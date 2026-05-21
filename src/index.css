@@ -3,8 +3,23 @@
 @tailwind utilities;
 
 body {
-  @apply font-body;
+  font-family: "Plus Jakarta Sans", Verdana, sans-serif;
 }
 html {
   scroll-behavior: smooth;
+}
+.perspective {
+  perspective: 1000px;
+}
+
+.transform-style {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
 }
