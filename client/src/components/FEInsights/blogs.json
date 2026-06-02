@@ -1,0 +1,23 @@
+[
+  {
+    "id": "fe-1",
+    "title": "Optimizing React rendering: when to memoize",
+    "excerpt": "Practical tips on when to use React.memo, useCallback and useMemo to avoid unnecessary renders.",
+    "date": "2026-05-27",
+    "url": "#"
+  },
+  {
+    "id": "fe-2",
+    "title": "Progressive image loading patterns",
+    "excerpt": "How to implement blur-up, responsive srcset and lazy-loading strategies for better performance.",
+    "date": "2026-05-20",
+    "url": "#"
+  },
+  {
+    "id": "fe-3",
+    "title": "Micro-frontends: when and how",
+    "excerpt": "An overview of approaches (iframes, module federation) and trade-offs for scaling frontend teams.",
+    "date": "2026-05-15",
+    "url": "#"
+  }
+]
